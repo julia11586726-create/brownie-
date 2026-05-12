@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brownie dos Sonhos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#fff8f3;
+      color:#3b2416;
+    }
+
+    header{
+      min-height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1600&auto=format&fit=crop') center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:700px;
+      color:white;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      line-height:1.1;
+    }
+
+    .hero p{
+      font-size:1.2rem;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#8b4513;
+      color:white;
+      text-decoration:none;
+      border-radius:50px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#a0522d;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .titulo h2{
+      font-size:2.5rem;
+      color:#5a2d0c;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      color:#6b3410;
+    }
+
+    .preco{
+      margin-top:15px;
+      font-size:1.3rem;
+      font-weight:bold;
+      color:#8b4513;
+    }
+
+    .depoimentos{
+      background:#5a2d0c;
+      color:white;
+      text-align:center;
+    }
+
+    .depoimentos-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .depoimento{
+      background:rgba(255,255,255,0.1);
+      padding:25px;
+      border-radius:20px;
+    }
+
+    footer{
+      background:#3b2416;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:2.8rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>O Melhor Brownie da Cidade 🍫</h1>
+      <p>
+        Brownies artesanais super recheados, feitos com chocolate premium
+        e entregues fresquinhos na sua casa.
+      </p>
+
+      <a href="#sabores" class="btn">Ver Sabores</a>
+    </div>
+  </header>
+
+  <section id="sabores">
+    <div class="titulo">
+      <h2>Nossos Sabores</h2>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop" alt="Brownie Tradicional">
+
+        <div class="card-content">
+          <h3>Brownie Tradicional</h3>
+          <p>
+            Massa intensa de chocolate com casquinha crocante.
+          </p>
+
+          <div class="preco">R$ 12,90</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?q=80&w=1200&auto=format&fit=crop" alt="Brownie com Nutella">
+
+        <div class="card-content">
+          <h3>Brownie com Nutella</h3>
+          <p>
+            Recheado com muito creme de Nutella.
+          </p>
+
+          <div class="preco">R$ 15,90</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1200&auto=format&fit=crop" alt="Brownie com Sorvete">
+
+        <div class="card-content">
+          <h3>Brownie Supreme</h3>
+          <p>
+            Brownie quente servido com sorvete e calda.
+          </p>
+
+          <div class="preco">R$ 19,90</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+ 
+
+  
+
+</body>
+</html>
+<script>
+
+  // BOTÃO WHATSAPP
+
+  const whatsappBtn = document.querySelector('a[href*="wa.me"]');
+
+  whatsappBtn.addEventListener('click', function(event){
+
+    event.preventDefault();
+
+    const mensagem =
+      "Olá! Quero pedir brownies 🍫";
+
+    const telefone = "5599999999999";
+
+    const url =
+      `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
+
+    window.open(url, "_blank");
+  });
+
+
+  // ANIMAÇÃO NOS CARDS
+
+  const cards = document.querySelectorAll('.card');
+
+  cards.forEach(card => {
+
+    card.addEventListener('mouseenter', () => {
+      card.style.transform = 'translateY(-10px) scale(1.03)';
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'translateY(0) scale(1)';
+    });
+
+  });
+
+
+  // SCROLL SUAVE
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+    anchor.addEventListener('click', function (e) {
+
+      e.preventDefault();
+
+      const section =
+        document.querySelector(this.getAttribute('href'));
+
+      section.scrollIntoView({
+        behavior: 'smooth'
+      });
+
+    });
+
+  });
+
+</script>
+
+<section id="cardapio">
+
+  <style>
+
+    #cardapio{
+      padding:80px 10%;
+      background:#fff8f3;
+    }
+
+    .titulo-cardapio{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .titulo-cardapio h2{
+      font-size:2.8rem;
+      color:#5a2d0c;
+      margin-bottom:10px;
+    }
+
+    .titulo-cardapio p{
+      color:#666;
+      font-size:1.1rem;
+    }
+
+    .categoria{
+      margin-bottom:60px;
+    }
+
+    .categoria h3{
+      font-size:2rem;
+      margin-bottom:25px;
+      color:#8b4513;
+      border-left:8px solid #8b4513;
+      padding-left:15px;
+    }
+
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .menu-item{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .menu-item:hover{
+      transform:translateY(-8px);
+    }
+
+    .menu-item img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .menu-content{
+      padding:20px;
+    }
+
+    .menu-content h4{
+      font-size:1.4rem;
+      margin-bottom:10px;
+      color:#5a2d0c;
+    }
+
+    .menu-content p{
+      color:#666;
+      line-height:1.5;
+      margin-bottom:15px;
+    }
+
+    .preco{
+      font-size:1.4rem;
+      font-weight:bold;
+      color:#8b4513;
+      margin-bottom:20px;
+    }
+
+    .btn-pedir{
+      display:inline-block;
+      background:#8b4513;
+      color:white;
+      text-decoration:none;
+      padding:12px 25px;
+      border-radius:50px;
+      transition:0.3s;
+      font-weight:600;
+    }
+
+    .btn-pedir:hover{
+      background:#a0522d;
+    }
+
+    @media(max-width:768px){
+
+      .titulo-cardapio h2{
+        font-size:2rem;
+      }
+
+      .categoria h3{
+        font-size:1.6rem;
+      }
+
+    }
+
+  </style>
+
+  <div class="titulo-cardapio">
+    <h2>Nosso Cardápio 🍫</h2>
+
+    <p>
+      Brownies artesanais feitos com ingredientes premium
+    </p>
+  </div>
+
+  <!-- TRADICIONAIS -->
+
+  <div class="categoria">
+
+    <h3>Brownies Tradicionais</h3>
+
+    <div class="menu-grid">
+
+      <div class="menu-item">
+
+        <img
+          src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Tradicional</h4>
+
+          <p>
+            Massa intensa de chocolate com casquinha crocante.
+          </p>
+
+          <div class="preco">R$ 12,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Brownie Tradicional 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+      <div class="menu-item">
+
+        <img
+          src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Nutella</h4>
+
+          <p>
+            Recheado com muito creme de Nutella.
+          </p>
+
+          <div class="preco">R$ 15,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Brownie de Nutella 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+      <div class="menu-item">
+
+        <img
+          src="https://www.socilink.com/wp-content/uploads/2020/02/203-1-e1580722774633.jpg"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Doce de Leite</h4>
+
+          <p>
+            Brownie recheado com doce de leite cremoso.
+          </p>
+
+          <div class="preco">R$ 15,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Brownie de Doce de Leite 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ESPECIAIS -->
+
+  <div class="categoria">
+
+    <h3>Brownies Especiais</h3>
+
+    <div class="menu-grid">
+
+      <div class="menu-item">
+
+        <img
+          src="  https://mojo.generalmills.com/api/public/content/sS4pHI6D60amINCdILBUzw_webp_base.webp?v=0949cbcc&t=191ddcab8d1c415fa10fa00a14351227"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Oreo Supreme</h4>
+
+          <p>
+            Chocolate intenso com pedaços crocantes de Oreo.
+          </p>
+
+          <div class="preco">R$ 18,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Brownie Oreo Supreme 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+      <div class="menu-item">
+
+        <img
+          src="https://www.confeiteiradesucesso.com/wp-content/uploads/2021/06/browniechocolatebranco.jpg"
+
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Brownie Branco</h4>
+
+          <p>
+            Massa de chocolate branco com gotas de chocolate.
+          </p>
+
+          <div class="preco">R$ 17,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Brownie Branco 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+      <div class="menu-item">
+
+        <img
+          src="https://truffle-assets.tastemadecontent.net/b005cf66-brownie-prestigio_l_thumb.jpg"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Prestígio</h4>
+
+          <p>
+            Recheio cremoso de coco com chocolate premium.
+          </p>
+
+          <div class="preco">R$ 16,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Brownie Prestígio 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- COMBOS -->
+
+  <div class="categoria">
+
+    <h3>Combos</h3>
+
+    <div class="menu-grid">
+
+      <div class="menu-item">
+
+        <img
+          src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Combo Casal</h4>
+
+          <p>
+            4 brownies + 2 bebidas geladas.
+          </p>
+
+          <div class="preco">R$ 49,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Combo Casal 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+      <div class="menu-item">
+
+        <img
+          src="https://i.ytimg.com/vi/2VQcb5Zs8X8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA1If6MrAYqEJMPSfY9XRXqRDCgHw"
+    
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Combo Festa</h4>
+
+          <p>
+            Caixa com 12 brownies variados.
+          </p>
+
+          <div class="preco">R$ 119,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Combo Festa 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+      <div class="menu-item">
+
+        <img
+          src="https://i.pinimg.com/736x/e5/3d/d9/e53dd91c0cb0dd1eb18f5860fecd9d88.jpg"
+          alt=""
+        >
+
+        <div class="menu-content">
+
+          <h4>Mini Brownies</h4>
+
+          <p>
+            Caixa com 20 mini brownies gourmet.
+          </p>
+
+          <div class="preco">R$ 79,90</div>
+
+          <a
+            class="btn-pedir"
+            target="_blank"
+            href="https://wa.me/5599999999999?text=Olá! Quero pedir Mini Brownies 🍫"
+          >
+            Pedir
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+    <section style="text-align:center;">
+    <div class="titulo">
+      <h2>Peça Agora Mesmo</h2>
+    </div>
+
+    <p style="margin-bottom:30px; font-size:1.1rem;">
+      Faça seu pedido pelo WhatsApp e receba em casa.
+    </p>
+
+    <a href="https://wa.me/5599999999999" class="btn">
+      Pedir no WhatsApp
+    </a>
+  </section>
+
+
+   <section class="depoimentos">
+    <div class="titulo">
+      <h2>O Que Nossos Clientes Dizem</h2>
+    </div>
+
+    <div class="depoimentos-grid">
+
+      <div class="depoimento">
+        <p>
+          “O melhor brownie que já comi na vida. Muito chocolatudo!”
+        </p>
+        <strong>— Ana Clara</strong>
+      </div>
+
+      <div class="depoimento">
+        <p>
+          “Entrega rápida e brownies perfeitos. Virei cliente fiel.”
+        </p>
+        <strong>— Lucas Mendes</strong>
+      </div>
+
+      <div class="depoimento">
+        <p>
+          “A casquinha crocante é absurda. Recomendo demais.”
+        </p>
+        <strong>— Fernanda Souza</strong>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <footer>
+    <p>© 2026 Brownie dos Sonhos — Todos os direitos reservados.</p>
+  </footer>
